@@ -1,5 +1,11 @@
 # @platforma-open/milaboratories.graph-maker.model
 
+## 1.5.7
+
+### Patch Changes
+
+- 54af7ed: update dependencies
+
 ## 1.5.6
 
 ### Patch Changes

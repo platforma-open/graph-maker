@@ -1,5 +1,7 @@
 # @platforma-open/milaboratories.graph-maker
 
+## 1.5.7
+
 ## 1.5.6
 
 ### Patch Changes

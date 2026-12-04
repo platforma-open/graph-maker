@@ -1,5 +1,11 @@
 # @platforma-open/milaboratories.graph-maker
 
+## 1.5.8
+
+### Patch Changes
+
+- 7a14140: Update workflow SDK
+
 ## 1.5.7
 
 ## 1.5.6

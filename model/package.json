@@ -1,6 +1,6 @@
 {
   "name": "@platforma-open/milaboratories.graph-maker.model",
-  "version": "1.5.7",
+  "version": "1.5.8",
   "private": true,
   "description": "Block config",
   "type": "module",

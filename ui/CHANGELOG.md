@@ -1,5 +1,11 @@
 # @platforma-open/milaboratories.graph-maker.ui
 
+## 1.5.8
+
+### Patch Changes
+
+- @platforma-open/milaboratories.graph-maker.model@1.5.8
+
 ## 1.5.7
 
 ### Patch Changes

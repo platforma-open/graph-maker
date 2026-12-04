@@ -1,6 +1,6 @@
 {
   "name": "@platforma-open/milaboratories.graph-maker",
-  "version": "1.5.7",
+  "version": "1.5.8",
   "files": [
     "dist",
     "block-pack"

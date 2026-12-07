@@ -33,20 +33,67 @@ const sample = axis("pl7.app/sampleId");
 const expression = column("pl7.app/rna-seq/expression");
 const cluster = column("pl7.app/rna-seq/cluster", "String");
 
+/**
+ * The defaults graph-maker applied to a page, by input. Its type names every input of every
+ * chart type, so the inputs no default went to are listed empty.
+ */
+const usedDefaultOptions: GraphMakerState["usedDefaultOptions"] = {
+  y: [{ selectedSource: expression }],
+  primaryGrouping: [{ selectedSource: cluster }],
+  secondaryGrouping: [],
+  filters: [],
+  tabBy: [],
+  facetBy: [],
+  x: [],
+  xGroupBy: [],
+  yGroupBy: [],
+  xSortBy: [],
+  ySortBy: [],
+  value: [],
+  valueSize: [],
+  valueColor: [],
+  grouping: [],
+  highlight: [],
+  label: [],
+  shape: [],
+  size: [],
+  opacity: [],
+  tooltipContent: [],
+  additionalCurves: [],
+  annotationsX: [],
+  annotationsY: [],
+  height: [],
+  labels: [],
+  tableContent: [],
+  nodeColor: [],
+  nodeShape: [],
+  nodeSize: [],
+  lineColor: [],
+  heatmapForSequence: [],
+  heatmapAnnotation: [],
+  heatmapAxis: [],
+  heatmapGroup: [],
+  selectionStage: [],
+  weight: [],
+};
+
 /** What the reader leaves behind on a page by working with it; none of it travels. */
-const viewState = {
+const viewState: Partial<GraphMakerState> = {
   currentTab: "statistics",
   zoomState: 150,
   selectedPolygons: [
-    [
-      [0, 0],
-      [1, 0],
-      [1, 1],
-    ],
+    {
+      points: [
+        [0, 0],
+        [1, 0],
+        [1, 1],
+      ],
+      closed: true,
+    },
   ],
-  usedDefaultOptions: { discrete: [] },
+  usedDefaultOptions,
   tooltipHintWasShown: true,
-} as unknown as Partial<GraphMakerState>;
+};
 
 function boxPage(): GraphPageState {
   return {
@@ -78,10 +125,20 @@ function boxPage(): GraphPageState {
       layersSettings: { box: { showOutliers: false, gapWidth: 0.3 } },
       statisticsSettings: { overall: { data: { testMethod: "kruskal" } } },
       dataBindAes: {
-        [cluster]: { palette: "rainbow", order: ["a", "b"] },
-      } as unknown as GraphMakerState["dataBindAes"],
+        [cluster]: {
+          type: "categorical",
+          palette: "magnetic",
+          naAes: { color: "#cccccc", lineShape: "dashed", dotShape: "4" },
+          order: ["b", "a"],
+          hidden: { a: true },
+          mapping: {
+            a: { aes: { color: "#e00000" }, colorIdx: 3 },
+            b: { aes: { dotShape: "21" }, colorIdx: 0 },
+          },
+        },
+      },
       ...viewState,
-    } as GraphMakerState,
+    },
     settings: { chartType: "discrete" },
   };
 }

@@ -1,5 +1,14 @@
 # @platforma-open/milaboratories.graph-maker.ui
 
+## 1.6.0
+
+### Patch Changes
+
+- d60cdbb: Update the block SDK (model, UI, test) to 1.97.
+- Updated dependencies [761720d]
+- Updated dependencies [d60cdbb]
+  - @platforma-open/milaboratories.graph-maker.model@1.6.0
+
 ## 1.5.8
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @platforma-open/milaboratories.graph-maker
 
+## 1.6.0
+
+### Patch Changes
+
+- 761720d: The block can now take params onto existing graph pages: each page's chart, data mapping and settings are set as the params say, while its open tab, zoom, lasso and other view state stay with the page of the same id.
+- d60cdbb: Update the block SDK (model, UI, test) to 1.97.
+
 ## 1.5.8
 
 ### Patch Changes

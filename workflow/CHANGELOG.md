@@ -1,5 +1,11 @@
 # @platforma-open/milaboratories.graph-maker.workflow
 
+## 1.6.0
+
+### Patch Changes
+
+- d60cdbb: Update the block SDK (model, UI, test) to 1.97.
+
 ## 1.5.8
 
 ### Patch Changes
